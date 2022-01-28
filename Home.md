@@ -1,0 +1,1 @@
+I am not sure yet what kind of project I would like to work on, but in the past I have used open source companion programs for various games before and might be interested in contributing to something of that nature.
